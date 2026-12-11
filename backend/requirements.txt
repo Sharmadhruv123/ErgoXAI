@@ -1,0 +1,34 @@
+# Core Backend & API
+flask>=3.0.0,<3.2
+flask-cors>=4.0.0,<6.0
+flask-socketio>=5.3.0,<6.0
+python-dotenv>=1.0.0,<2.0
+werkzeug>=3.0.0,<4.0
+
+# Computer Vision & Pose Estimation
+opencv-python>=4.9.0,<4.12
+mediapipe>=0.10.18,<0.11
+Pillow>=10.0.0,<12.0
+
+# Data Processing & Scientific Computing
+numpy>=1.26.0,<2.0
+pandas>=2.2.0,<2.4
+scipy>=1.12.0,<1.16
+
+# Machine Learning & Deep Learning (Optimized for 16 GB RAM CPU/Windows)
+scikit-learn>=1.4.0,<1.7
+tensorflow>=2.16.1,<2.19
+keras>=3.5.0,<3.9
+joblib>=1.3.0,<1.6
+
+# Explainable AI (XAI)
+shap>=0.45.0,<0.48
+lime>=0.2.0.1,<0.3
+
+# Database (MySQL)
+mysql-connector-python>=9.0.0,<10.0
+
+# Utilities & Testing
+psutil>=5.9.0,<7.0
+pytest>=8.0.0,<9.0
+requests>=2.31.0,<3.0

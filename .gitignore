@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.cache/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+
+# Datasets & Large Binaries (keep structure via .gitkeep)
+dataset/raw/*
+!dataset/raw/.gitkeep
+dataset/processed/*
+!dataset/processed/.gitkeep
+dataset/custom/*
+!dataset/custom/.gitkeep
+dataset/splits/*
+!dataset/splits/.gitkeep
+
+# Trained Models & Outputs
+trained_models/*
+!trained_models/.gitkeep
+outputs/*
+!outputs/.gitkeep
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.task
+*.mp4
+*.avi
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
